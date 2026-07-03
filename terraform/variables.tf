@@ -44,3 +44,26 @@ variable "ec2_instance_type" {
   type        = string
   default     = "t3.micro" # free-tier eligible
 }
+
+# --- Application config injected into the container ---
+variable "gemini_api_key" {
+  description = "Google Gemini API key for embeddings + generation."
+  type        = string
+  sensitive   = true
+}
+
+variable "clerk_issuer" {
+  description = "Clerk issuer URL (must match the token 'iss' claim)."
+  type        = string
+}
+
+variable "clerk_jwks_url" {
+  description = "Clerk JWKS URL used to validate JWTs."
+  type        = string
+}
+
+variable "frontend_origin" {
+  description = "Browser origin allowed by CORS."
+  type        = string
+  default     = "http://localhost:5173"
+}
