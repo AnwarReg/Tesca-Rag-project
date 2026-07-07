@@ -67,3 +67,9 @@ variable "frontend_origin" {
   type        = string
   default     = "http://localhost:5173"
 }
+
+variable "github_repo" {
+  description = "GitHub repo (owner/name) allowed to assume the deploy role via OIDC."
+  type        = string
+  default     = "AnwarReg/Tesca-Rag-project"
+}
