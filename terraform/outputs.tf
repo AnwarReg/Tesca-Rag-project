@@ -27,3 +27,8 @@ output "documents_bucket" {
   description = "S3 bucket holding uploaded documents."
   value       = aws_s3_bucket.documents.id
 }
+
+output "github_actions_role_arn" {
+  description = "ARN of the deploy role — set as the AWS_DEPLOY_ROLE_ARN GitHub secret."
+  value       = aws_iam_role.github_actions.arn
+}
