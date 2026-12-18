@@ -39,6 +39,28 @@ python backend/evaluation/run_evaluation.py --summarize backend/evaluation/dev-r
 
 Use the `dev` split for iterations, and the same `holdout` split once the chosen improvements are fixed. Record corpus and dataset hashes, models, configuration, and generated reports along with the experiment. Avoid conflating synthetic evaluation measurements with production accuracy.
 
+## Phase 2 controlled experiments
+
+Run retrieval-only comparisons with the same 24 development questions, top-K and embeddings while changing only chunking. The `character` strategy reproduces the original 1,000-character windows and 150-character overlap. `words` uses whitespace-separated lexical words as a token-length proxy (170 words, 25 overlap). `section` preserves numbered headings and splits long sections with bounded character windows. Reports record the strategy, chunk counts, character and word lengths, and recall and MRR.
+
+```powershell
+docker compose cp backend/evaluation app:/tmp/evaluation
+docker compose exec -e PYTHONPATH=/app app python /tmp/evaluation/run_evaluation.py --split dev --retrieval-only --chunk-strategy character --output /tmp/phase2-character.json
+docker compose exec -e PYTHONPATH=/app app python /tmp/evaluation/run_evaluation.py --split dev --retrieval-only --chunk-strategy words --output /tmp/phase2-words.json
+docker compose exec -e PYTHONPATH=/app app python /tmp/evaluation/run_evaluation.py --split dev --retrieval-only --chunk-strategy section --output /tmp/phase2-section.json
+```
+
+For source attribution, replay the exact Phase 1 ranked passages under the two context modes. The legacy mode reproduces the original prompt. The attributed mode attaches filename and available page provenance to each passage and asks the model to cite the corresponding reference. Replay validates dataset, retrieval settings, corpus hashes, and saved passages and skips indexing and query embedding. Retrieval and end-to-end latency are null because those calls were omitted. Use a minimum five-second query interval for generation when using the free-tier provider, and resume if quota or temporary provider faults interrupt either run.
+
+```powershell
+docker compose exec -e PYTHONPATH=/app app python /tmp/evaluation/run_evaluation.py --split dev --chunk-strategy character --context-mode legacy --reuse-retrieval /tmp/evaluation/results/phase1-baseline.json --output /tmp/phase2-legacy.json --min-query-interval 5
+docker compose exec -e PYTHONPATH=/app app python /tmp/evaluation/run_evaluation.py --split dev --chunk-strategy character --context-mode attributed --reuse-retrieval /tmp/evaluation/results/phase1-baseline.json --output /tmp/phase2-attributed.json --min-query-interval 5
+```
+
+Copy the reports back to separate local paths using `docker compose cp app:/tmp/<report>.json backend/evaluation/results/<report>.json`. Do not overwrite Phase 1.
+
+The attributed-mode response records resolved citations, including source filename, reference, excerpt, and page bounds when known. The text-only dataset has no authoritative pages, so page bounds are null. Grade `grade.citation_supported` as true only when cited excerpts support the substantive factual claims and are attached to the correct sources. Missing citations for factual attributed answers count as false. Leave pure abstentions and legacy-mode answers null. The summary reports citation accuracy with its applicable-case denominator, questions with citations, and citations with page metadata. Validate page numbers separately using actual multipage PDF ingestion and citation resolution, since the text benchmark cannot measure page-level accuracy. When available, the model version returned by Gemini is recorded alongside token usage.
+
 ## Existing tenant isolation
 
 Run the following check in the same local container after copying the evaluation folder. It queries two synthetic owners with identical vectors, exercises the real PostgreSQL retrieval and listing filters, and rolls back the fixtures. It does not call Gemini or test Clerk authentication.
