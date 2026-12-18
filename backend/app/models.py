@@ -33,6 +33,9 @@ class Chunk(Base):
         Integer, ForeignKey("documents.id", ondelete="CASCADE"), nullable=False
     )
     content = Column(Text, nullable=False)
+    # Older documents have no reliable page numbers until they are re-indexed.
+    page_start = Column(Integer, nullable=True)
+    page_end = Column(Integer, nullable=True)
     embedding = Column(Vector(768))
     created_at = Column(DateTime, default=_utcnow)
 
