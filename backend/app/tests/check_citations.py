@@ -47,7 +47,7 @@ def check():
     # Exercise actual PDF extraction and persistence with two chunk strategies.
     with SessionLocal() as db, patch.object(gemini, "embed", side_effect=lambda texts: [vector] * len(texts)):
         try:
-            split = process_document(db, owner, "page-sections.pdf", sample_pdf(), strategy="section")
+            split = process_document(db, owner, "page-sections.pdf", sample_pdf())
             assert [(chunk.page_start, chunk.page_end) for chunk in split.chunks] == [(1, 1), (2, 2)]
             assert "First page" in split.chunks[0].content
             assert "Second page" in split.chunks[1].content

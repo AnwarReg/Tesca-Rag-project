@@ -8,7 +8,8 @@ CHUNK_SIZE = 1000
 CHUNK_OVERLAP = 150
 WORD_CHUNK_SIZE = 170
 WORD_CHUNK_OVERLAP = 25
-DEFAULT_STRATEGY = "character"
+# Development results favor page-bounded sections for ranking and prompt size.
+DEFAULT_STRATEGY = "section"
 STRATEGIES = ("character", "words", "section")
 
 # Numbered headings in the extracted training manuals mark coherent sections.

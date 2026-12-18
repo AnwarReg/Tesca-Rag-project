@@ -57,9 +57,22 @@ docker compose exec -e PYTHONPATH=/app app python /tmp/evaluation/run_evaluation
 docker compose exec -e PYTHONPATH=/app app python /tmp/evaluation/run_evaluation.py --split dev --chunk-strategy character --context-mode attributed --reuse-retrieval /tmp/evaluation/results/phase1-baseline.json --output /tmp/phase2-attributed.json --min-query-interval 5
 ```
 
+The selected section-based configuration can be compared by replaying the section retrieval report with the same attributed prompt.
+
+```powershell
+docker compose exec -e PYTHONPATH=/app app python /tmp/evaluation/run_evaluation.py --split dev --chunk-strategy section --context-mode attributed --reuse-retrieval /tmp/phase2-section.json --output /tmp/phase2-sections-attributed.json --min-query-interval 5
+```
+
 Copy the reports back to separate local paths using `docker compose cp app:/tmp/<report>.json backend/evaluation/results/<report>.json`. Do not overwrite Phase 1.
 
 The attributed-mode response records resolved citations, including source filename, reference, excerpt, and page bounds when known. The text-only dataset has no authoritative pages, so page bounds are null. Grade `grade.citation_supported` as true only when cited excerpts support the substantive factual claims and are attached to the correct sources. Missing citations for factual attributed answers count as false. Leave pure abstentions and legacy-mode answers null. The summary reports citation accuracy with its applicable-case denominator, questions with citations, and citations with page metadata. Validate page numbers separately using actual multipage PDF ingestion and citation resolution, since the text benchmark cannot measure page-level accuracy. When available, the model version returned by Gemini is recorded alongside token usage.
+
+The following two checks use an in-memory two-page PDF and local PostgreSQL. The first uses mocked Gemini responses for deterministic assertions. The second makes live Gemini embedding and generation calls to verify that the normal query path can cite the second physical page.
+
+```powershell
+docker compose exec app python -m app.tests.check_citations
+docker compose exec -e PYTHONPATH=/app app python /tmp/evaluation/check_live_pdf_citation.py
+```
 
 ## Existing tenant isolation
 

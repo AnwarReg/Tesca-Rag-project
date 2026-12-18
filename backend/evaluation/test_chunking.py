@@ -15,7 +15,7 @@ class ChunkingTests(unittest.TestCase):
         text = "A" * 850 + "B" * 850 + "C" * 10
         expected = [text[start : start + 1000] for start in range(0, len(text), 850)]
         self.assertEqual(baseline_chunk(text), expected)
-        self.assertEqual([chunk.content for chunk in chunk_pages([(None, text)])], expected)
+        self.assertEqual([chunk.content for chunk in chunk_pages([(None, text)], "character")], expected)
 
     def test_character_and_word_strategies_retain_page_ranges(self):
         # An empty page between text pages still keeps the true physical range.
@@ -29,6 +29,7 @@ class ChunkingTests(unittest.TestCase):
         pages = [(1, "Manual\n\n1. Reset\nReset instructions.\n\n2. Inspect\nInspection instructions."),
                  (2, "3. Verify\nVerification instructions.")]
         chunks = chunk_pages(pages, "section")
+        self.assertEqual(chunk_pages(pages), chunks)
         self.assertEqual([chunk.page_start for chunk in chunks], [1, 1, 2])
         self.assertEqual([chunk.page_end for chunk in chunks], [1, 1, 2])
         self.assertTrue(chunks[0].content.startswith("Manual\n\n1. Reset"))

@@ -10,15 +10,15 @@ RAG retrieves chunks instead of whole documents. Chunk boundaries determine how 
 
 Actual page numbers enter the chunker through extracted PDF page metadata. The synthetic benchmark consists of extracted text fixtures and carries unknown page values. It can compare section structure and content retrieval while page provenance is checked separately using physical-page inputs.
 
+The selected default for new PDF ingestion is section-aware chunking. The development benchmark found higher retrieval ranking quality and lower generation token usage with section-sized passages, with one additional relevance error in the combined answer run. Character and word-based strategies remain available for reproducible comparisons.
+
 ## Development corpus structural comparison
 
 Before testing embeddings and generation, all four original fixture documents were chunked using each strategy. Only the 24 development questions supplied reference excerpts. The 12 holdout questions remain reserved.
 
-| Strategy | Chunks | Median characters | Shortest / longest | Indexed text / original | Development evidence excerpts contained |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Character | 12 | 1,000 | 80 / 1,000 | 1.13 | 34/34 |
-| Words | 12 | 1,021.5 | 21 / 1,103 | 1.13 | 34/34 |
-| Section | 20 | 441 | 310 / 556 | 1.00 | 34/34 |
+- **Character** produced 12 chunks, with a median length of 1,000 characters and a range of 80–1,000. Indexed text was 1.13 times the original length, and all 34 reference excerpts were contained.
+- **Words** produced 12 chunks, with a median length of 1,021.5 characters and a range of 21–1,103. Indexed text was 1.13 times the original length, and all 34 reference excerpts were contained.
+- **Section** produced 20 chunks, with a median length of 441 characters and a range of 310–556. Indexed text was the same length as the original, and all 34 reference excerpts were contained.
 
 The containment check compares whitespace-normalized reference excerpts against chunks from the expected file. Every labeled excerpt is contained in at least one chunk under each strategy. This indicates that later differences in retrieval are likely related to similarity rankings or the amount and relevance of surrounding context. The structural check does not measure retrieval recall or answer quality. Section chunking produces more candidates and narrower passages on these manuals, giving the top-five ranker a more selective search problem.
 
