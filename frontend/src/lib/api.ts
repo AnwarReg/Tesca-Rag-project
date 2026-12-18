@@ -11,6 +11,16 @@ export interface DocumentOut {
 export interface QueryResponse {
   answer: string;
   sources: string[];
+  citations?: Citation[];
+}
+
+export interface Citation {
+  reference: number;
+  document_id: number;
+  filename: string;
+  page_start: number | null;
+  page_end: number | null;
+  excerpt: string;
 }
 
 /**

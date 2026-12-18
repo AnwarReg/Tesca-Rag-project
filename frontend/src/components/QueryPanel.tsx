@@ -49,9 +49,28 @@ export default function QueryPanel() {
       {result && (
         <div>
           <p className="whitespace-pre-wrap text-sm text-gray-800">{result.answer}</p>
-          {result.sources.length > 0 && (
+          {result.citations && result.citations.length > 0 && (
+            <div className="mt-4 space-y-2">
+              <h3 className="text-sm font-medium text-gray-800">Supporting passages</h3>
+              {/* Display app-resolved document and page references with inspectable evidence. */}
+              {result.citations.map((citation) => (
+                <details key={citation.reference} className="rounded border border-gray-200 p-2 text-xs">
+                  <summary className="cursor-pointer font-medium text-gray-700">
+                    [{citation.reference}] {citation.filename}
+                    {citation.page_start == null
+                      ? " · Page unavailable"
+                      : citation.page_end != null && citation.page_end !== citation.page_start
+                        ? ` · Pages ${citation.page_start}–${citation.page_end}`
+                        : ` · Page ${citation.page_start}`}
+                  </summary>
+                  <p className="mt-2 whitespace-pre-wrap text-gray-600">{citation.excerpt}</p>
+                </details>
+              ))}
+            </div>
+          )}
+          {result.sources.length > 0 && (!result.citations || result.citations.length === 0) && (
             <p className="mt-3 text-xs text-gray-500">
-              Sources: {result.sources.join(", ")}
+              Retrieved documents: {result.sources.join(", ")}
             </p>
           )}
         </div>
