@@ -1,0 +1,17 @@
+ORBIT O20 SORTING CONSOLE
+Fictional training manual, revision D
+
+1. Overview
+The O20 sorting console simulates the assignment of sample items to named training groups. The overview panel displays the active group set, a recorded sample total, and the last classroom notification. A card labeled COMPLETE indicates that all sample items in the simulated session have recorded group assignments. The console displays its model on the About screen. The About screen also shows revision D of the training documentation.
+
+2. Group sets
+The O20 can store up to four group sets. Each set contains a display name, a group list, and a color scheme for the classroom interface. The standard group set is named SORT-A. The group preview lists the set name and the sample labels before a trainer starts the simulated session. A trainer may change the group set in the Group Library. Completed session records keep the original group set name even after a new group set is selected.
+
+3. Notification reference
+Notification O-12 means the selected group set has no group list. Notification O-20 means a simulated item has no recorded assignment. Notification O-22 means the color scheme could not be displayed. The notification list retains the eight most recent entries. The notification details screen shows the group set name and the time the entry was recorded. Acknowledging the notification changes its classroom review marker.
+
+4. Classroom summary
+To view a session summary, open the Session Log and select a completed session. Then choose Show Assignments to list each recorded group assignment. Finally, choose Back to Summary to view the total number of assigned sample items. The summary includes the group set and the session completion date. Viewing assignments has no effect on stored counts or group assignments. The report preview is formatted for classroom discussions.
+
+5. Language and display
+The training console offers two interface languages, English and French. Changing the interface language updates menu labels while preserving stored group assignments. The classroom Help screen includes a glossary of simulator terms. The model identifier, software build label, and manual revision are independent fields on the About screen. The guide describes only the O20 classroom simulator.

@@ -1,0 +1,17 @@
+VELA V300 BENCH LABELER
+Fictional training manual, revision A
+
+1. Status screen
+The Status screen shows the selected label profile, the current batch count, and the last recorded alert. A batch count describes how many labels were recorded for the current job. The Help screen shows the manual revision and the firmware version as separate fields. The Status screen displays READY when a label profile is selected and the simulated job is idle.
+
+2. Label profiles
+The V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.
+
+3. Alert reference
+Alert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.
+
+4. Job history
+The Job History screen shows the last completed training batches. Each entry includes the label profile, the count recorded for that batch, and the date it finished. The batch summary can be reviewed on the screen after the job finishes. A completed job remains in history when the operator switches profiles.
+
+5. Model identification
+The model identification screen displays V300, the fictional unit serial number, and the manual revision. This manual covers only the Vela V300 bench labeler. The identification screen allows a trainer to confirm which simulated unit an operator is viewing during a classroom exercise.

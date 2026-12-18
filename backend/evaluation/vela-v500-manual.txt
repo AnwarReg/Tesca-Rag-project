@@ -1,0 +1,17 @@
+VELA V500 DESKTOP LABELER
+Fictional training manual, revision C
+
+1. Status and controls
+The home screen displays the active profile and the number of labels in the current simulated batch. The indicator READY means a profile is selected but the simulated batch has not started. The indicator HOLD means an instructor has paused a training batch. A banner identifies the model and firmware revision. The firmware revision is a field maintained separately from the manual revision.
+
+2. Profiles and preview
+The V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.
+
+3. Alerts and diagnostic history
+Alert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.
+
+4. Training report
+To create a training report, open Job History and select a completed batch. Next, choose Review Summary to inspect the profile and count. Finally, select Export Training Summary to save the report to the classroom folder. A report includes the model name, profile, recorded count, and completion date. The software displays a confirmation when the export is complete. Training reports are for classroom records.
+
+5. Display preferences
+The training interface offers three display themes: Light, Dark, and High Contrast. The screen preview updates when a theme is selected. The preference only changes the appearance of the classroom interface. It does not change any recorded job, alert history, or report. Dark mode is the default display theme for the V500. The model identification screen displays V500 and revision C of this training manual.

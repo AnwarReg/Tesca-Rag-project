@@ -1,0 +1,17 @@
+NOVA N40 INSPECTION STATION
+Fictional training manual, revision B
+
+1. Dashboard
+The inspection dashboard presents a sample counter, an active inspection program, and a simulated result. A green card labeled PASS represents a sample whose recorded result lies within the training tolerance. A grey card labeled PENDING means a result has not been recorded. The dashboard also provides access to the Session History screen. Session History stores completed classroom sessions for later review.
+
+2. Inspection programs
+The N40 stores up to six inspection programs. The standard classroom program is called CHECK-10. A program has a name, a reference label, and a display layout. The reference label appears in the sample preview next to the current program name. The program can be changed from the Program Library. Switching programs does not remove completed sessions from Session History.
+
+3. Simulator alerts
+Alert N-04 means the reference label is missing from the selected inspection program. Alert N-09 means a sample result has not been recorded. Alert N-17 means the selected display layout could not be loaded. The alert details display the current inspection program and the recorded time. The simulator keeps the five most recent alert entries. A trainer can inspect the alert archive to review classroom exercises.
+
+4. Session review
+To review a finished session, open Session History and select the completed session. Then choose View Samples to inspect the recorded sample results. Choose Return to Summary to display the session count and program name. The summary displays each session's start date and recorded sample count. The report preview shows whether the session is completed. Reading a summary does not modify any sample result.
+
+5. Sample display
+The default sample preview displays a simulated image and its recorded result side by side. The alternate compact view hides the image but continues to show the result. The result can still be reviewed from the session history even when the compact view is selected. The Help screen displays the fictional software build label and the training manual revision. The model identification screen displays N40 and identifies the inspection station as a classroom simulator.

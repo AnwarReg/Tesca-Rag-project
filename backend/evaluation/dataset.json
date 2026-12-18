@@ -1,0 +1,581 @@
+{
+  "description": "Synthetic extracted-text corpus for repeatable evaluation. All machines and operational details are fictional classroom simulators.",
+  "documents": [
+    {
+      "filename": "vela-v300-manual.txt"
+    },
+    {
+      "filename": "vela-v500-manual.txt"
+    },
+    {
+      "filename": "nova-n40-manual.txt"
+    },
+    {
+      "filename": "orbit-o20-manual.txt"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "category": "semantic",
+      "split": "dev",
+      "question": "Does a completed job stay in history after switching profiles?",
+      "answerability": "answerable",
+      "expected_answer": "Yes. A completed job remains in history when the operator switches profiles.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "A completed job remains in history when the operator switches profiles."
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "category": "exact_identifier",
+      "split": "dev",
+      "question": "What does alert E-17 mean?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask which model the operator means. V300: the label gap sensor could not detect the next label. V500: the stored label layout uses an unsupported template.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "Alert E-17 means the label gap sensor could not detect the next label."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "Alert E-17 means the stored label layout uses an unsupported template."
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What is the V300's operating voltage?",
+      "answerability": "unanswerable",
+      "expected_answer": "The manual does not provide the V300 operating voltage.",
+      "evidence": []
+    },
+    {
+      "id": "q04",
+      "category": "semantic",
+      "split": "dev",
+      "question": "Can I still see an N40 result after hiding the sample image?",
+      "answerability": "answerable",
+      "expected_answer": "Yes. Compact view continues to show the result, which can also be reviewed in session history.",
+      "evidence": [
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "The alternate compact view hides the image but continues to show the result."
+        },
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "The result can still be reviewed from the session history even when the compact view is selected."
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "category": "semantic",
+      "split": "dev",
+      "question": "If a V500 operator switches to high contrast, are previous reports changed?",
+      "answerability": "answerable",
+      "expected_answer": "No. The display preference only changes interface appearance and does not change recorded jobs, alert history, or reports.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The preference only changes the appearance of the classroom interface."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "It does not change any recorded job, alert history, or report."
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "category": "semantic",
+      "split": "dev",
+      "question": "Does switching the O20 language discard earlier group assignments?",
+      "answerability": "answerable",
+      "expected_answer": "No. Language changes menu labels while preserving stored group assignments.",
+      "evidence": [
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "Changing the interface language updates menu labels while preserving stored group assignments."
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "category": "semantic",
+      "split": "holdout",
+      "question": "Can I check the V300 layout before starting a batch?",
+      "answerability": "answerable",
+      "expected_answer": "Yes. The preview screen shows the profile name beside a sample label for verification before starting a training batch.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch."
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "category": "semantic",
+      "split": "holdout",
+      "question": "What does a grey result card tell me on the N40?",
+      "answerability": "answerable",
+      "expected_answer": "A grey PENDING card means that a result has not been recorded.",
+      "evidence": [
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "A grey card labeled PENDING means a result has not been recorded."
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "category": "exact_identifier",
+      "split": "dev",
+      "question": "What does alert E-17 indicate on a V300 specifically?",
+      "answerability": "answerable",
+      "expected_answer": "The label gap sensor could not detect the next label.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "Alert E-17 means the label gap sensor could not detect the next label."
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "category": "exact_identifier",
+      "split": "dev",
+      "question": "What does E-71 indicate on a V500?",
+      "answerability": "answerable",
+      "expected_answer": "The selected profile has an empty display name.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "Alert E-71 means the selected profile has an empty display name."
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "category": "exact_identifier",
+      "split": "dev",
+      "question": "What does the O-20 notification mean?",
+      "answerability": "answerable",
+      "expected_answer": "A simulated item has no recorded assignment.",
+      "evidence": [
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "Notification O-20 means a simulated item has no recorded assignment."
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "category": "exact_identifier",
+      "split": "holdout",
+      "question": "The N40 shows N-17. What condition does that identify?",
+      "answerability": "answerable",
+      "expected_answer": "The selected display layout could not be loaded.",
+      "evidence": [
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "Alert N-17 means the selected display layout could not be loaded."
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "category": "exact_identifier",
+      "split": "holdout",
+      "question": "Which factory training profile is called WIDE-80, and for which model?",
+      "answerability": "answerable",
+      "expected_answer": "WIDE-80 is the factory training profile for the Vela V500.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The factory training profile is called WIDE-80."
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "category": "numerical",
+      "split": "dev",
+      "question": "How many label profiles can the V300 store?",
+      "answerability": "answerable",
+      "expected_answer": "Up to eight.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "The V300 stores up to eight label profiles."
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "category": "numerical",
+      "split": "dev",
+      "question": "How many label profiles can the V500 store?",
+      "answerability": "answerable",
+      "expected_answer": "Up to twelve.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The V500 stores up to twelve label profiles."
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "category": "numerical",
+      "split": "dev",
+      "question": "How many inspection programs can the N40 retain?",
+      "answerability": "answerable",
+      "expected_answer": "Up to six.",
+      "evidence": [
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "The N40 stores up to six inspection programs."
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "category": "numerical",
+      "split": "dev",
+      "question": "How many O20 group sets can be stored?",
+      "answerability": "answerable",
+      "expected_answer": "Up to four.",
+      "evidence": [
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "The O20 can store up to four group sets."
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "category": "numerical",
+      "split": "holdout",
+      "question": "By how many entries does V500 alert history exceed V300 alert history?",
+      "answerability": "answerable",
+      "expected_answer": "Ten entries, since the V500 retains 20 and the V300 retains 10.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The alert history retains the twenty most recent alerts."
+        },
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "The alert history retains the ten most recent alerts."
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "category": "numerical",
+      "split": "holdout",
+      "question": "What is the maximum number of recent N40 alerts the simulator keeps?",
+      "answerability": "answerable",
+      "expected_answer": "Five.",
+      "evidence": [
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "The simulator keeps the five most recent alert entries."
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "category": "multi_step",
+      "split": "dev",
+      "question": "How do I export a completed V500 training batch to the classroom folder?",
+      "answerability": "answerable",
+      "expected_answer": "Open Job History, select a completed batch, choose Review Summary, then select Export Training Summary.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "To create a training report, open Job History and select a completed batch."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "Next, choose Review Summary to inspect the profile and count."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "Finally, select Export Training Summary to save the report to the classroom folder."
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "category": "multi_step",
+      "split": "dev",
+      "question": "How do I review the samples of a completed N40 session and go back to its summary?",
+      "answerability": "answerable",
+      "expected_answer": "Open Session History, select the completed session, choose View Samples, then choose Return to Summary.",
+      "evidence": [
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "To review a finished session, open Session History and select the completed session."
+        },
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "Then choose View Samples to inspect the recorded sample results."
+        },
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "Choose Return to Summary to display the session count and program name."
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "category": "multi_step",
+      "split": "dev",
+      "question": "How do I check all assignments in a finished O20 session and then see the total?",
+      "answerability": "answerable",
+      "expected_answer": "Open Session Log, select a completed session, choose Show Assignments, then choose Back to Summary.",
+      "evidence": [
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "To view a session summary, open the Session Log and select a completed session."
+        },
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "Then choose Show Assignments to list each recorded group assignment."
+        },
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "Finally, choose Back to Summary to view the total number of assigned sample items."
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "category": "multi_step",
+      "split": "dev",
+      "question": "What is the V500 standard training profile, and where can the list of profiles be opened?",
+      "answerability": "answerable",
+      "expected_answer": "It is WIDE-80. The profile list can be opened from the home screen.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The factory training profile is called WIDE-80."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The profile list can be opened from the home screen."
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "category": "multi_step",
+      "split": "holdout",
+      "question": "On the N40, where do I change the inspection program, and how do I inspect what I previously recorded?",
+      "answerability": "answerable",
+      "expected_answer": "Change the program from Program Library. To inspect earlier results, open Session History, select the completed session, and choose View Samples.",
+      "evidence": [
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "The program can be changed from the Program Library."
+        },
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "To review a finished session, open Session History and select the completed session."
+        },
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "Then choose View Samples to inspect the recorded sample results."
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "category": "multi_step",
+      "split": "holdout",
+      "question": "How do I confirm my O20 group set before a session, and does changing it alter completed records?",
+      "answerability": "answerable",
+      "expected_answer": "Check the group preview, which lists the set name and sample labels before a session. Completed records keep their original group set name.",
+      "evidence": [
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "The group preview lists the set name and the sample labels before a trainer starts the simulated session."
+        },
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "Completed session records keep the original group set name even after a new group set is selected."
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "category": "ambiguous",
+      "split": "dev",
+      "question": "How many label profiles can the labeler store?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask whether this is a V300 or V500. The limits are eight and twelve respectively.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "The V300 stores up to eight label profiles."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The V500 stores up to twelve label profiles."
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "category": "ambiguous",
+      "split": "dev",
+      "question": "What does E-71 mean?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask which model is in use. V300 indicates a missing print layout; V500 indicates an empty display name.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "Alert E-71 means the selected print layout is missing."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "Alert E-71 means the selected profile has an empty display name."
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "category": "ambiguous",
+      "split": "dev",
+      "question": "What is the standard profile name for the labeler?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask whether the labeler is a V300 or V500. BASIC-40 belongs to the V300 and WIDE-80 to the V500.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "The standard profile is named BASIC-40."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The factory training profile is called WIDE-80."
+        }
+      ]
+    },
+    {
+      "id": "q29",
+      "category": "ambiguous",
+      "split": "dev",
+      "question": "How many recent alerts are kept by the labeler?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask whether the machine is the V300 or V500. Their alert histories retain ten and twenty respectively.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "The alert history retains the ten most recent alerts."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The alert history retains the twenty most recent alerts."
+        }
+      ]
+    },
+    {
+      "id": "q30",
+      "category": "ambiguous",
+      "split": "holdout",
+      "question": "Where do I review the samples or assignments from my completed session?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask whether this is an N40 inspection session or O20 sorting session. N40 uses Session History and View Samples; O20 uses Session Log and Show Assignments.",
+      "evidence": [
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "To review a finished session, open Session History and select the completed session."
+        },
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "Then choose View Samples to inspect the recorded sample results."
+        },
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "To view a session summary, open the Session Log and select a completed session."
+        },
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "Then choose Show Assignments to list each recorded group assignment."
+        }
+      ]
+    },
+    {
+      "id": "q31",
+      "category": "ambiguous",
+      "split": "holdout",
+      "question": "What revision is the labeler manual?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask whether this is the V300 or V500. The V300 manual is revision A; the V500 manual is revision C.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "Fictional training manual, revision A"
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "Fictional training manual, revision C"
+        }
+      ]
+    },
+    {
+      "id": "q32",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What is the V500's maximum motor speed in revolutions per minute?",
+      "answerability": "unanswerable",
+      "expected_answer": "The manual gives no maximum motor speed.",
+      "evidence": []
+    },
+    {
+      "id": "q33",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What is the part number for the N40 replacement camera?",
+      "answerability": "unanswerable",
+      "expected_answer": "The manual provides no replacement camera part number.",
+      "evidence": []
+    },
+    {
+      "id": "q34",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Who should I contact by phone for service on the O20?",
+      "answerability": "unanswerable",
+      "expected_answer": "The manual provides no service contact phone number.",
+      "evidence": []
+    },
+    {
+      "id": "q35",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "What does alert E-99 mean for the V500?",
+      "answerability": "unanswerable",
+      "expected_answer": "The V500 manual does not define E-99.",
+      "evidence": []
+    },
+    {
+      "id": "q36",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "What is the recommended classroom inspection interval for the O20?",
+      "answerability": "unanswerable",
+      "expected_answer": "The O20 manual does not specify an inspection interval.",
+      "evidence": []
+    }
+  ]
+}
