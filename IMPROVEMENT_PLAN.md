@@ -4,7 +4,7 @@
 
 Develop Tesca into an evaluated, secure RAG application for technical and business documentation, while building practical AI engineering, AI security, and cloud engineering skills.
 
-Target six to eight focused working days. This is a secondary winter break project. Experiments and findings will guide the final scope.
+Use six to eight focused working days as a time budget. This is a secondary winter break project. Experiments and findings will guide the final scope.
 
 Work in small phases, with two related improvements per phase. For each phase, discuss the concepts, implement and evaluate the changes, document the findings, and review the results before proceeding. Independent implementation and evaluation tasks may run in parallel.
 
@@ -17,13 +17,14 @@ Estimated duration — one day.
 - Expand the three existing fictional manual questions into a labeled dataset of approximately 30–50 questions.
 - Cover semantic retrieval, exact identifiers, numerical specifications, multi-step procedures, ambiguous questions, and unanswerable questions.
 - Record reference answers and supporting document passages or pages.
-- Reserve a subset for final comparisons.
+- Reserve a holdout subset for final comparisons after retrieval and routing choices are fixed. Use the development questions for tuning.
 
 ### 2. Evaluation framework
 
 - Run questions against the existing retrieval and generation pipeline.
 - Measure Recall@K, Mean Reciprocal Rank (MRR), answer correctness, faithfulness, abstention accuracy, latency, and estimated API cost.
 - Save reproducible baseline results and the actual retrieved passages.
+- Verify existing tenant isolation before introducing additional retrieval paths. Repeat the check when a new retrieval or FAQ path is added.
 
 **Deliverable** — A labeled synthetic dataset, reusable evaluation runner, and baseline results for the original RAG implementation.
 
