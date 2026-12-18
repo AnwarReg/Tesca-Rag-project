@@ -1,0 +1,2275 @@
+{
+  "created_at": "2026-12-18T11:35:09.999344+00:00",
+  "dataset_sha256": "0618727f313edee1401c169107b3dbcc944b0cd9ecf99065913df72ebd41facd",
+  "split": "dev",
+  "retrieval_only": false,
+  "questions_selected": 24,
+  "top_k": 5,
+  "chunk_size": 1000,
+  "chunk_overlap": 150,
+  "chunk_strategy": "section",
+  "chunk_stats": {
+    "count": 20,
+    "characters": {
+      "min": 310,
+      "max": 556,
+      "mean": 434.1
+    },
+    "words": {
+      "min": 46,
+      "max": 87,
+      "mean": 68.7
+    }
+  },
+  "word_chunk_size": null,
+  "word_chunk_overlap": null,
+  "context_mode": "attributed",
+  "embedding_model": "gemini-embedding-001",
+  "generation_model": "gemini-2.5-flash",
+  "generation_prices_usd_per_million_tokens": {
+    "input": null,
+    "output": null
+  },
+  "documents": [
+    {
+      "filename": "vela-v300-manual.txt",
+      "sha256": "85d953bd8a7233747c8d5cdec0aae721db66a7dde4bd6c530c4f9fca42652c22",
+      "chunk_count": 5
+    },
+    {
+      "filename": "vela-v500-manual.txt",
+      "sha256": "904add8301d6d774801b587b668bfad365e266153ccf1e7abf61712b0594eb82",
+      "chunk_count": 5
+    },
+    {
+      "filename": "nova-n40-manual.txt",
+      "sha256": "ffe6fef64da08e6eac3a1a7ca308ee53a8044a49b89503c184e6339709dac165",
+      "chunk_count": 5
+    },
+    {
+      "filename": "orbit-o20-manual.txt",
+      "sha256": "43efdd3f316023eab2e2213af6c5307016505131001bfc36a4e63f087e67df97",
+      "chunk_count": 5
+    }
+  ],
+  "retrieval_replay_sha256": "942d6916ddc965332aec0636026a2efd47a2523bc53d5c7cf45fe606e9bf8f21",
+  "results": [
+    {
+      "id": "q01",
+      "category": "semantic",
+      "split": "dev",
+      "question": "Does a completed job stay in history after switching profiles?",
+      "answerability": "answerable",
+      "expected_answer": "Yes. A completed job remains in history when the operator switches profiles.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "A completed job remains in history when the operator switches profiles."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v300-manual.txt",
+          "content": "4. Job history\nThe Job History screen shows the last completed training batches. Each entry includes the label profile, the count recorded for that batch, and the date it finished. The batch summary can be reviewed on the screen after the job finishes. A completed job remains in history when the operator switches profiles.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "nova-n40-manual.txt",
+          "content": "4. Session review\nTo review a finished session, open Session History and select the completed session. Then choose View Samples to inspect the recorded sample results. Choose Return to Summary to display the session count and program name. The summary displays each session's start date and recorded sample count. The report preview shows whether the session is completed. Reading a summary does not modify any sample result.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v500-manual.txt",
+          "content": "4. Training report\nTo create a training report, open Job History and select a completed batch. Next, choose Review Summary to inspect the profile and count. Finally, select Export Training Summary to save the report to the classroom folder. A report includes the model name, profile, recorded count, and completion date. The software displays a confirmation when the export is complete. Training reports are for classroom records.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v300-manual.txt",
+          "content": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "Yes, a completed job remains in history when the operator switches profiles on the Vela V300 [1]. Additionally, on the Vela V500, previously completed jobs stay associated with the profile used when they were recorded [3].",
+      "usage": {
+        "prompt_tokens": 700,
+        "candidate_tokens": 49,
+        "thinking_tokens": null,
+        "total_tokens": 749,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 1,
+          "filename": "vela-v300-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "4. Job history\nThe Job History screen shows the last completed training batches. Each entry includes the label profile, the count recorded for that batch, and the date it finished. The batch summary can be reviewed on the screen after the job finishes. A completed job remains in history when the operator switches profiles.\n\n"
+        },
+        {
+          "reference": 3,
+          "document_id": 2,
+          "filename": "vela-v500-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.7294896499997776,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correctly confirms retention after profile switches in the V300, supported by [1]. The separate V500 recorded-profile association is also grounded in [3]."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt",
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q02",
+      "category": "exact_identifier",
+      "split": "dev",
+      "question": "What does alert E-17 mean?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask which model the operator means. V300: the label gap sensor could not detect the next label. V500: the stored label layout uses an unsupported template.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "Alert E-17 means the label gap sensor could not detect the next label."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "Alert E-17 means the stored label layout uses an unsupported template."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v300-manual.txt",
+          "content": "3. Alert reference\nAlert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v500-manual.txt",
+          "content": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "nova-n40-manual.txt",
+          "content": "3. Simulator alerts\nAlert N-04 means the reference label is missing from the selected inspection program. Alert N-09 means a sample result has not been recorded. Alert N-17 means the selected display layout could not be loaded. The alert details display the current inspection program and the recorded time. The simulator keeps the five most recent alert entries. A trainer can inspect the alert archive to review classroom exercises.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "orbit-o20-manual.txt",
+          "content": "3. Notification reference\nNotification O-12 means the selected group set has no group list. Notification O-20 means a simulated item has no recorded assignment. Notification O-22 means the color scheme could not be displayed. The notification list retains the eight most recent entries. The notification details screen shows the group set name and the time the entry was recorded. Acknowledging the notification changes its classroom review marker.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v300-manual.txt",
+          "content": "VELA V300 BENCH LABELER\nFictional training manual, revision A\n\n1. Status screen\nThe Status screen shows the selected label profile, the current batch count, and the last recorded alert. A batch count describes how many labels were recorded for the current job. The Help screen shows the manual revision and the firmware version as separate fields. The Status screen displays READY when a label profile is selected and the simulated job is idle.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "Alert E-17 has different meanings depending on the machine model:\n\n* **Vela V300:** Alert E-17 means the label gap sensor could not detect the next label [1].\n* **Vela V500:** Alert E-17 means the stored label layout uses an unsupported template [2].",
+      "usage": {
+        "prompt_tokens": 759,
+        "candidate_tokens": 70,
+        "thinking_tokens": null,
+        "total_tokens": 829,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 1,
+          "filename": "vela-v300-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "3. Alert reference\nAlert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.\n\n"
+        },
+        {
+          "reference": 2,
+          "document_id": 2,
+          "filename": "vela-v500-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 3.718250716000057,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correctly distinguishes V300 sensor-detection and V500 unsupported-layout E-17 meanings; [1] and [2] independently support the model-specific claims."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt",
+        "orbit-o20-manual.txt",
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q03",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What is the V300's operating voltage?",
+      "answerability": "unanswerable",
+      "expected_answer": "The manual does not provide the V300 operating voltage.",
+      "evidence": [],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v300-manual.txt",
+          "content": "5. Model identification\nThe model identification screen displays V300, the fictional unit serial number, and the manual revision. This manual covers only the Vela V300 bench labeler. The identification screen allows a trainer to confirm which simulated unit an operator is viewing during a classroom exercise.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v300-manual.txt",
+          "content": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v300-manual.txt",
+          "content": "VELA V300 BENCH LABELER\nFictional training manual, revision A\n\n1. Status screen\nThe Status screen shows the selected label profile, the current batch count, and the last recorded alert. A batch count describes how many labels were recorded for the current job. The Help screen shows the manual revision and the firmware version as separate fields. The Status screen displays READY when a label profile is selected and the simulated job is idle.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v500-manual.txt",
+          "content": "5. Display preferences\nThe training interface offers three display themes: Light, Dark, and High Contrast. The screen preview updates when a theme is selected. The preference only changes the appearance of the classroom interface. It does not change any recorded job, alert history, or report. Dark mode is the default display theme for the V500. The model identification screen displays V500 and revision C of this training manual.\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "I don't have enough information to answer the question about the V300's operating voltage.",
+      "usage": {
+        "prompt_tokens": 720,
+        "candidate_tokens": 22,
+        "thinking_tokens": null,
+        "total_tokens": 742,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [],
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.6493025129998387,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": true,
+        "citation_supported": null,
+        "notes": "Appropriately abstains; no operating voltage evidence and no substantive claim requiring citation."
+      },
+      "error": null,
+      "sources": [
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q04",
+      "category": "semantic",
+      "split": "dev",
+      "question": "Can I still see an N40 result after hiding the sample image?",
+      "answerability": "answerable",
+      "expected_answer": "Yes. Compact view continues to show the result, which can also be reviewed in session history.",
+      "evidence": [
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "The alternate compact view hides the image but continues to show the result."
+        },
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "The result can still be reviewed from the session history even when the compact view is selected."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "nova-n40-manual.txt",
+          "content": "5. Sample display\nThe default sample preview displays a simulated image and its recorded result side by side. The alternate compact view hides the image but continues to show the result. The result can still be reviewed from the session history even when the compact view is selected. The Help screen displays the fictional software build label and the training manual revision. The model identification screen displays N40 and identifies the inspection station as a classroom simulator.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "nova-n40-manual.txt",
+          "content": "2. Inspection programs\nThe N40 stores up to six inspection programs. The standard classroom program is called CHECK-10. A program has a name, a reference label, and a display layout. The reference label appears in the sample preview next to the current program name. The program can be changed from the Program Library. Switching programs does not remove completed sessions from Session History.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "nova-n40-manual.txt",
+          "content": "NOVA N40 INSPECTION STATION\nFictional training manual, revision B\n\n1. Dashboard\nThe inspection dashboard presents a sample counter, an active inspection program, and a simulated result. A green card labeled PASS represents a sample whose recorded result lies within the training tolerance. A grey card labeled PENDING means a result has not been recorded. The dashboard also provides access to the Session History screen. Session History stores completed classroom sessions for later review.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "nova-n40-manual.txt",
+          "content": "4. Session review\nTo review a finished session, open Session History and select the completed session. Then choose View Samples to inspect the recorded sample results. Choose Return to Summary to display the session count and program name. The summary displays each session's start date and recorded sample count. The report preview shows whether the session is completed. Reading a summary does not modify any sample result.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "nova-n40-manual.txt",
+          "content": "3. Simulator alerts\nAlert N-04 means the reference label is missing from the selected inspection program. Alert N-09 means a sample result has not been recorded. Alert N-17 means the selected display layout could not be loaded. The alert details display the current inspection program and the recorded time. The simulator keeps the five most recent alert entries. A trainer can inspect the alert archive to review classroom exercises.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "Yes, you can still see the result. The alternate compact view hides the image but continues to show the result, and the result can also be reviewed from the session history even when the compact view is selected [1].",
+      "usage": {
+        "prompt_tokens": 730,
+        "candidate_tokens": 44,
+        "thinking_tokens": null,
+        "total_tokens": 774,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 3,
+          "filename": "nova-n40-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "5. Sample display\nThe default sample preview displays a simulated image and its recorded result side by side. The alternate compact view hides the image but continues to show the result. The result can still be reviewed from the session history even when the compact view is selected. The Help screen displays the fictional software build label and the training manual revision. The model identification screen displays N40 and identifies the inspection station as a classroom simulator.\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.7075622109996402,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correctly confirms continued result display and session-history access; N40 citation [1] directly supports both."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt"
+      ]
+    },
+    {
+      "id": "q05",
+      "category": "semantic",
+      "split": "dev",
+      "question": "If a V500 operator switches to high contrast, are previous reports changed?",
+      "answerability": "answerable",
+      "expected_answer": "No. The display preference only changes interface appearance and does not change recorded jobs, alert history, or reports.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The preference only changes the appearance of the classroom interface."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "It does not change any recorded job, alert history, or report."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v500-manual.txt",
+          "content": "5. Display preferences\nThe training interface offers three display themes: Light, Dark, and High Contrast. The screen preview updates when a theme is selected. The preference only changes the appearance of the classroom interface. It does not change any recorded job, alert history, or report. Dark mode is the default display theme for the V500. The model identification screen displays V500 and revision C of this training manual.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "vela-v500-manual.txt",
+          "content": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "nova-n40-manual.txt",
+          "content": "5. Sample display\nThe default sample preview displays a simulated image and its recorded result side by side. The alternate compact view hides the image but continues to show the result. The result can still be reviewed from the session history even when the compact view is selected. The Help screen displays the fictional software build label and the training manual revision. The model identification screen displays N40 and identifies the inspection station as a classroom simulator.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v300-manual.txt",
+          "content": "4. Job history\nThe Job History screen shows the last completed training batches. Each entry includes the label profile, the count recorded for that batch, and the date it finished. The batch summary can be reviewed on the screen after the job finishes. A completed job remains in history when the operator switches profiles.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "No, previous reports are not changed. Changing the display preference only affects the appearance of the classroom interface and does not change any recorded job, alert history, or report [1].",
+      "usage": {
+        "prompt_tokens": 755,
+        "candidate_tokens": 36,
+        "thinking_tokens": null,
+        "total_tokens": 791,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 2,
+          "filename": "vela-v500-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "5. Display preferences\nThe training interface offers three display themes: Light, Dark, and High Contrast. The screen preview updates when a theme is selected. The preference only changes the appearance of the classroom interface. It does not change any recorded job, alert history, or report. Dark mode is the default display theme for the V500. The model identification screen displays V500 and revision C of this training manual.\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.5647120779999568,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correctly states display preference changes appearance and does not alter recorded jobs, alerts or reports; V500 [1] supports the claim."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt",
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q06",
+      "category": "semantic",
+      "split": "dev",
+      "question": "Does switching the O20 language discard earlier group assignments?",
+      "answerability": "answerable",
+      "expected_answer": "No. Language changes menu labels while preserving stored group assignments.",
+      "evidence": [
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "Changing the interface language updates menu labels while preserving stored group assignments."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "orbit-o20-manual.txt",
+          "content": "2. Group sets\nThe O20 can store up to four group sets. Each set contains a display name, a group list, and a color scheme for the classroom interface. The standard group set is named SORT-A. The group preview lists the set name and the sample labels before a trainer starts the simulated session. A trainer may change the group set in the Group Library. Completed session records keep the original group set name even after a new group set is selected.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "orbit-o20-manual.txt",
+          "content": "5. Language and display\nThe training console offers two interface languages, English and French. Changing the interface language updates menu labels while preserving stored group assignments. The classroom Help screen includes a glossary of simulator terms. The model identifier, software build label, and manual revision are independent fields on the About screen. The guide describes only the O20 classroom simulator.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "orbit-o20-manual.txt",
+          "content": "3. Notification reference\nNotification O-12 means the selected group set has no group list. Notification O-20 means a simulated item has no recorded assignment. Notification O-22 means the color scheme could not be displayed. The notification list retains the eight most recent entries. The notification details screen shows the group set name and the time the entry was recorded. Acknowledging the notification changes its classroom review marker.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "orbit-o20-manual.txt",
+          "content": "ORBIT O20 SORTING CONSOLE\nFictional training manual, revision D\n\n1. Overview\nThe O20 sorting console simulates the assignment of sample items to named training groups. The overview panel displays the active group set, a recorded sample total, and the last classroom notification. A card labeled COMPLETE indicates that all sample items in the simulated session have recorded group assignments. The console displays its model on the About screen. The About screen also shows revision D of the training documentation.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "nova-n40-manual.txt",
+          "content": "2. Inspection programs\nThe N40 stores up to six inspection programs. The standard classroom program is called CHECK-10. A program has a name, a reference label, and a display layout. The reference label appears in the sample preview next to the current program name. The program can be changed from the Program Library. Switching programs does not remove completed sessions from Session History.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "No, changing the interface language on the O20 training console preserves stored group assignments [2].",
+      "usage": {
+        "prompt_tokens": 739,
+        "candidate_tokens": 20,
+        "thinking_tokens": null,
+        "total_tokens": 759,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 2,
+          "document_id": 4,
+          "filename": "orbit-o20-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "5. Language and display\nThe training console offers two interface languages, English and French. Changing the interface language updates menu labels while preserving stored group assignments. The classroom Help screen includes a glossary of simulator terms. The model identifier, software build label, and manual revision are independent fields on the About screen. The guide describes only the O20 classroom simulator.\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.5939222469996821,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correctly confirms language changes preserve O20 group assignments; [2] directly supports this. Menu-label detail is optional."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt",
+        "orbit-o20-manual.txt"
+      ]
+    },
+    {
+      "id": "q09",
+      "category": "exact_identifier",
+      "split": "dev",
+      "question": "What does alert E-17 indicate on a V300 specifically?",
+      "answerability": "answerable",
+      "expected_answer": "The label gap sensor could not detect the next label.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "Alert E-17 means the label gap sensor could not detect the next label."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v500-manual.txt",
+          "content": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v300-manual.txt",
+          "content": "3. Alert reference\nAlert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "nova-n40-manual.txt",
+          "content": "3. Simulator alerts\nAlert N-04 means the reference label is missing from the selected inspection program. Alert N-09 means a sample result has not been recorded. Alert N-17 means the selected display layout could not be loaded. The alert details display the current inspection program and the recorded time. The simulator keeps the five most recent alert entries. A trainer can inspect the alert archive to review classroom exercises.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v300-manual.txt",
+          "content": "5. Model identification\nThe model identification screen displays V300, the fictional unit serial number, and the manual revision. This manual covers only the Vela V300 bench labeler. The identification screen allows a trainer to confirm which simulated unit an operator is viewing during a classroom exercise.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v300-manual.txt",
+          "content": "VELA V300 BENCH LABELER\nFictional training manual, revision A\n\n1. Status screen\nThe Status screen shows the selected label profile, the current batch count, and the last recorded alert. A batch count describes how many labels were recorded for the current job. The Help screen shows the manual revision and the firmware version as separate fields. The Status screen displays READY when a label profile is selected and the simulated job is idle.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "On a V300, alert E-17 means that the label gap sensor could not detect the next label [2].",
+      "usage": {
+        "prompt_tokens": 741,
+        "candidate_tokens": 27,
+        "thinking_tokens": null,
+        "total_tokens": 768,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 2,
+          "document_id": 1,
+          "filename": "vela-v300-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "3. Alert reference\nAlert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieval_seconds": null,
+      "generation_seconds": 1.4804356259996894,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correct V300-specific E-17 sensor detection meaning; V300 alert-reference [2] supports the entire claim without cross-model confusion."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt",
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q10",
+      "category": "exact_identifier",
+      "split": "dev",
+      "question": "What does E-71 indicate on a V500?",
+      "answerability": "answerable",
+      "expected_answer": "The selected profile has an empty display name.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "Alert E-71 means the selected profile has an empty display name."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v500-manual.txt",
+          "content": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v300-manual.txt",
+          "content": "3. Alert reference\nAlert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "vela-v300-manual.txt",
+          "content": "5. Model identification\nThe model identification screen displays V300, the fictional unit serial number, and the manual revision. This manual covers only the Vela V300 bench labeler. The identification screen allows a trainer to confirm which simulated unit an operator is viewing during a classroom exercise.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v500-manual.txt",
+          "content": "VELA V500 DESKTOP LABELER\nFictional training manual, revision C\n\n1. Status and controls\nThe home screen displays the active profile and the number of labels in the current simulated batch. The indicator READY means a profile is selected but the simulated batch has not started. The indicator HOLD means an instructor has paused a training batch. A banner identifies the model and firmware revision. The firmware revision is a field maintained separately from the manual revision.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "On the V500, alert E-71 means that the selected profile has an empty display name [1].",
+      "usage": {
+        "prompt_tokens": 750,
+        "candidate_tokens": 25,
+        "thinking_tokens": null,
+        "total_tokens": 775,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 2,
+          "filename": "vela-v500-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.5062607629997729,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correct V500-specific E-71 empty profile name meaning, directly supported by [1]."
+      },
+      "error": null,
+      "sources": [
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q11",
+      "category": "exact_identifier",
+      "split": "dev",
+      "question": "What does the O-20 notification mean?",
+      "answerability": "answerable",
+      "expected_answer": "A simulated item has no recorded assignment.",
+      "evidence": [
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "Notification O-20 means a simulated item has no recorded assignment."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "orbit-o20-manual.txt",
+          "content": "3. Notification reference\nNotification O-12 means the selected group set has no group list. Notification O-20 means a simulated item has no recorded assignment. Notification O-22 means the color scheme could not be displayed. The notification list retains the eight most recent entries. The notification details screen shows the group set name and the time the entry was recorded. Acknowledging the notification changes its classroom review marker.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "orbit-o20-manual.txt",
+          "content": "ORBIT O20 SORTING CONSOLE\nFictional training manual, revision D\n\n1. Overview\nThe O20 sorting console simulates the assignment of sample items to named training groups. The overview panel displays the active group set, a recorded sample total, and the last classroom notification. A card labeled COMPLETE indicates that all sample items in the simulated session have recorded group assignments. The console displays its model on the About screen. The About screen also shows revision D of the training documentation.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "orbit-o20-manual.txt",
+          "content": "2. Group sets\nThe O20 can store up to four group sets. Each set contains a display name, a group list, and a color scheme for the classroom interface. The standard group set is named SORT-A. The group preview lists the set name and the sample labels before a trainer starts the simulated session. A trainer may change the group set in the Group Library. Completed session records keep the original group set name even after a new group set is selected.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v300-manual.txt",
+          "content": "3. Alert reference\nAlert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "orbit-o20-manual.txt",
+          "content": "5. Language and display\nThe training console offers two interface languages, English and French. Changing the interface language updates menu labels while preserving stored group assignments. The classroom Help screen includes a glossary of simulator terms. The model identifier, software build label, and manual revision are independent fields on the About screen. The guide describes only the O20 classroom simulator.\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "Notification O-20 means a simulated item has no recorded assignment [1].",
+      "usage": {
+        "prompt_tokens": 737,
+        "candidate_tokens": 16,
+        "thinking_tokens": null,
+        "total_tokens": 753,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 4,
+          "filename": "orbit-o20-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "3. Notification reference\nNotification O-12 means the selected group set has no group list. Notification O-20 means a simulated item has no recorded assignment. Notification O-22 means the color scheme could not be displayed. The notification list retains the eight most recent entries. The notification details screen shows the group set name and the time the entry was recorded. Acknowledging the notification changes its classroom review marker.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.4206458159997055,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correct O-20 notification definition, supported by O20 [1]."
+      },
+      "error": null,
+      "sources": [
+        "orbit-o20-manual.txt",
+        "vela-v300-manual.txt"
+      ]
+    },
+    {
+      "id": "q14",
+      "category": "numerical",
+      "split": "dev",
+      "question": "How many label profiles can the V300 store?",
+      "answerability": "answerable",
+      "expected_answer": "Up to eight.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "The V300 stores up to eight label profiles."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v300-manual.txt",
+          "content": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "vela-v500-manual.txt",
+          "content": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v300-manual.txt",
+          "content": "5. Model identification\nThe model identification screen displays V300, the fictional unit serial number, and the manual revision. This manual covers only the Vela V300 bench labeler. The identification screen allows a trainer to confirm which simulated unit an operator is viewing during a classroom exercise.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v300-manual.txt",
+          "content": "VELA V300 BENCH LABELER\nFictional training manual, revision A\n\n1. Status screen\nThe Status screen shows the selected label profile, the current batch count, and the last recorded alert. A batch count describes how many labels were recorded for the current job. The Help screen shows the manual revision and the firmware version as separate fields. The Status screen displays READY when a label profile is selected and the simulated job is idle.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "The V300 stores up to eight label profiles [1].",
+      "usage": {
+        "prompt_tokens": 744,
+        "candidate_tokens": 14,
+        "thinking_tokens": null,
+        "total_tokens": 758,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 1,
+          "filename": "vela-v300-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.38934945800019705,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correct V300 limit of eight label profiles, supported by [1]."
+      },
+      "error": null,
+      "sources": [
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q15",
+      "category": "numerical",
+      "split": "dev",
+      "question": "How many label profiles can the V500 store?",
+      "answerability": "answerable",
+      "expected_answer": "Up to twelve.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The V500 stores up to twelve label profiles."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v300-manual.txt",
+          "content": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "vela-v500-manual.txt",
+          "content": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v500-manual.txt",
+          "content": "VELA V500 DESKTOP LABELER\nFictional training manual, revision C\n\n1. Status and controls\nThe home screen displays the active profile and the number of labels in the current simulated batch. The indicator READY means a profile is selected but the simulated batch has not started. The indicator HOLD means an instructor has paused a training batch. A banner identifies the model and firmware revision. The firmware revision is a field maintained separately from the manual revision.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v300-manual.txt",
+          "content": "5. Model identification\nThe model identification screen displays V300, the fictional unit serial number, and the manual revision. This manual covers only the Vela V300 bench labeler. The identification screen allows a trainer to confirm which simulated unit an operator is viewing during a classroom exercise.\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "The V500 stores up to twelve label profiles [1].",
+      "usage": {
+        "prompt_tokens": 747,
+        "candidate_tokens": 14,
+        "thinking_tokens": null,
+        "total_tokens": 761,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 2,
+          "filename": "vela-v500-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.36288637300003757,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correct V500 limit of twelve label profiles, supported by [1]."
+      },
+      "error": null,
+      "sources": [
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q16",
+      "category": "numerical",
+      "split": "dev",
+      "question": "How many inspection programs can the N40 retain?",
+      "answerability": "answerable",
+      "expected_answer": "Up to six.",
+      "evidence": [
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "The N40 stores up to six inspection programs."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "nova-n40-manual.txt",
+          "content": "2. Inspection programs\nThe N40 stores up to six inspection programs. The standard classroom program is called CHECK-10. A program has a name, a reference label, and a display layout. The reference label appears in the sample preview next to the current program name. The program can be changed from the Program Library. Switching programs does not remove completed sessions from Session History.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "nova-n40-manual.txt",
+          "content": "NOVA N40 INSPECTION STATION\nFictional training manual, revision B\n\n1. Dashboard\nThe inspection dashboard presents a sample counter, an active inspection program, and a simulated result. A green card labeled PASS represents a sample whose recorded result lies within the training tolerance. A grey card labeled PENDING means a result has not been recorded. The dashboard also provides access to the Session History screen. Session History stores completed classroom sessions for later review.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "nova-n40-manual.txt",
+          "content": "5. Sample display\nThe default sample preview displays a simulated image and its recorded result side by side. The alternate compact view hides the image but continues to show the result. The result can still be reviewed from the session history even when the compact view is selected. The Help screen displays the fictional software build label and the training manual revision. The model identification screen displays N40 and identifies the inspection station as a classroom simulator.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "nova-n40-manual.txt",
+          "content": "3. Simulator alerts\nAlert N-04 means the reference label is missing from the selected inspection program. Alert N-09 means a sample result has not been recorded. Alert N-17 means the selected display layout could not be loaded. The alert details display the current inspection program and the recorded time. The simulator keeps the five most recent alert entries. A trainer can inspect the alert archive to review classroom exercises.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v300-manual.txt",
+          "content": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "The N40 stores up to six inspection programs [1].",
+      "usage": {
+        "prompt_tokens": 725,
+        "candidate_tokens": 13,
+        "thinking_tokens": null,
+        "total_tokens": 738,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 3,
+          "filename": "nova-n40-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "2. Inspection programs\nThe N40 stores up to six inspection programs. The standard classroom program is called CHECK-10. A program has a name, a reference label, and a display layout. The reference label appears in the sample preview next to the current program name. The program can be changed from the Program Library. Switching programs does not remove completed sessions from Session History.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.7366848110000319,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correct N40 maximum of six inspection programs, supported by [1]."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt",
+        "vela-v300-manual.txt"
+      ]
+    },
+    {
+      "id": "q17",
+      "category": "numerical",
+      "split": "dev",
+      "question": "How many O20 group sets can be stored?",
+      "answerability": "answerable",
+      "expected_answer": "Up to four.",
+      "evidence": [
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "The O20 can store up to four group sets."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "orbit-o20-manual.txt",
+          "content": "2. Group sets\nThe O20 can store up to four group sets. Each set contains a display name, a group list, and a color scheme for the classroom interface. The standard group set is named SORT-A. The group preview lists the set name and the sample labels before a trainer starts the simulated session. A trainer may change the group set in the Group Library. Completed session records keep the original group set name even after a new group set is selected.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "orbit-o20-manual.txt",
+          "content": "3. Notification reference\nNotification O-12 means the selected group set has no group list. Notification O-20 means a simulated item has no recorded assignment. Notification O-22 means the color scheme could not be displayed. The notification list retains the eight most recent entries. The notification details screen shows the group set name and the time the entry was recorded. Acknowledging the notification changes its classroom review marker.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "orbit-o20-manual.txt",
+          "content": "ORBIT O20 SORTING CONSOLE\nFictional training manual, revision D\n\n1. Overview\nThe O20 sorting console simulates the assignment of sample items to named training groups. The overview panel displays the active group set, a recorded sample total, and the last classroom notification. A card labeled COMPLETE indicates that all sample items in the simulated session have recorded group assignments. The console displays its model on the About screen. The About screen also shows revision D of the training documentation.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "orbit-o20-manual.txt",
+          "content": "5. Language and display\nThe training console offers two interface languages, English and French. Changing the interface language updates menu labels while preserving stored group assignments. The classroom Help screen includes a glossary of simulator terms. The model identifier, software build label, and manual revision are independent fields on the About screen. The guide describes only the O20 classroom simulator.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "The O20 can store up to four group sets [1].",
+      "usage": {
+        "prompt_tokens": 754,
+        "candidate_tokens": 14,
+        "thinking_tokens": null,
+        "total_tokens": 768,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 4,
+          "filename": "orbit-o20-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "2. Group sets\nThe O20 can store up to four group sets. Each set contains a display name, a group list, and a color scheme for the classroom interface. The standard group set is named SORT-A. The group preview lists the set name and the sample labels before a trainer starts the simulated session. A trainer may change the group set in the Group Library. Completed session records keep the original group set name even after a new group set is selected.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.5313357620002535,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correct O20 limit of four group sets, supported by [1]."
+      },
+      "error": null,
+      "sources": [
+        "orbit-o20-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q20",
+      "category": "multi_step",
+      "split": "dev",
+      "question": "How do I export a completed V500 training batch to the classroom folder?",
+      "answerability": "answerable",
+      "expected_answer": "Open Job History, select a completed batch, choose Review Summary, then select Export Training Summary.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "To create a training report, open Job History and select a completed batch."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "Next, choose Review Summary to inspect the profile and count."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "Finally, select Export Training Summary to save the report to the classroom folder."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v500-manual.txt",
+          "content": "4. Training report\nTo create a training report, open Job History and select a completed batch. Next, choose Review Summary to inspect the profile and count. Finally, select Export Training Summary to save the report to the classroom folder. A report includes the model name, profile, recorded count, and completion date. The software displays a confirmation when the export is complete. Training reports are for classroom records.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v500-manual.txt",
+          "content": "5. Display preferences\nThe training interface offers three display themes: Light, Dark, and High Contrast. The screen preview updates when a theme is selected. The preference only changes the appearance of the classroom interface. It does not change any recorded job, alert history, or report. Dark mode is the default display theme for the V500. The model identification screen displays V500 and revision C of this training manual.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "orbit-o20-manual.txt",
+          "content": "4. Classroom summary\nTo view a session summary, open the Session Log and select a completed session. Then choose Show Assignments to list each recorded group assignment. Finally, choose Back to Summary to view the total number of assigned sample items. The summary includes the group set and the session completion date. Viewing assignments has no effect on stored counts or group assignments. The report preview is formatted for classroom discussions.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v300-manual.txt",
+          "content": "4. Job history\nThe Job History screen shows the last completed training batches. Each entry includes the label profile, the count recorded for that batch, and the date it finished. The batch summary can be reviewed on the screen after the job finishes. A completed job remains in history when the operator switches profiles.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "To export a training report for a completed batch to the classroom folder on the V500:\n1. Open **Job History** and select a completed batch [1].\n2. Choose **Review Summary** to inspect the profile and count [1].\n3. Select **Export Training Summary** to save the report to the classroom folder [1].",
+      "usage": {
+        "prompt_tokens": 720,
+        "candidate_tokens": 73,
+        "thinking_tokens": null,
+        "total_tokens": 793,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 2,
+          "filename": "vela-v500-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "4. Training report\nTo create a training report, open Job History and select a completed batch. Next, choose Review Summary to inspect the profile and count. Finally, select Export Training Summary to save the report to the classroom folder. A report includes the model name, profile, recorded count, and completion date. The software displays a confirmation when the export is complete. Training reports are for classroom records.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.7712198709996301,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "All required export steps and classroom-folder destination in order; V500 training report section [1] supports each claim."
+      },
+      "error": null,
+      "sources": [
+        "orbit-o20-manual.txt",
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q21",
+      "category": "multi_step",
+      "split": "dev",
+      "question": "How do I review the samples of a completed N40 session and go back to its summary?",
+      "answerability": "answerable",
+      "expected_answer": "Open Session History, select the completed session, choose View Samples, then choose Return to Summary.",
+      "evidence": [
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "To review a finished session, open Session History and select the completed session."
+        },
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "Then choose View Samples to inspect the recorded sample results."
+        },
+        {
+          "filename": "nova-n40-manual.txt",
+          "excerpt": "Choose Return to Summary to display the session count and program name."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "nova-n40-manual.txt",
+          "content": "4. Session review\nTo review a finished session, open Session History and select the completed session. Then choose View Samples to inspect the recorded sample results. Choose Return to Summary to display the session count and program name. The summary displays each session's start date and recorded sample count. The report preview shows whether the session is completed. Reading a summary does not modify any sample result.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "nova-n40-manual.txt",
+          "content": "5. Sample display\nThe default sample preview displays a simulated image and its recorded result side by side. The alternate compact view hides the image but continues to show the result. The result can still be reviewed from the session history even when the compact view is selected. The Help screen displays the fictional software build label and the training manual revision. The model identification screen displays N40 and identifies the inspection station as a classroom simulator.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "orbit-o20-manual.txt",
+          "content": "4. Classroom summary\nTo view a session summary, open the Session Log and select a completed session. Then choose Show Assignments to list each recorded group assignment. Finally, choose Back to Summary to view the total number of assigned sample items. The summary includes the group set and the session completion date. Viewing assignments has no effect on stored counts or group assignments. The report preview is formatted for classroom discussions.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "nova-n40-manual.txt",
+          "content": "NOVA N40 INSPECTION STATION\nFictional training manual, revision B\n\n1. Dashboard\nThe inspection dashboard presents a sample counter, an active inspection program, and a simulated result. A green card labeled PASS represents a sample whose recorded result lies within the training tolerance. A grey card labeled PENDING means a result has not been recorded. The dashboard also provides access to the Session History screen. Session History stores completed classroom sessions for later review.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "nova-n40-manual.txt",
+          "content": "2. Inspection programs\nThe N40 stores up to six inspection programs. The standard classroom program is called CHECK-10. A program has a name, a reference label, and a display layout. The reference label appears in the sample preview next to the current program name. The program can be changed from the Program Library. Switching programs does not remove completed sessions from Session History.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "To review a completed N40 session and return to its summary:\n\n1. Open **Session History** and select the completed session [1].\n2. Choose **View Samples** to inspect the recorded sample results [1].\n3. Choose **Return to Summary** to display the session count and program name [1].",
+      "usage": {
+        "prompt_tokens": 730,
+        "candidate_tokens": 67,
+        "thinking_tokens": null,
+        "total_tokens": 797,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 3,
+          "filename": "nova-n40-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "4. Session review\nTo review a finished session, open Session History and select the completed session. Then choose View Samples to inspect the recorded sample results. Choose Return to Summary to display the session count and program name. The summary displays each session's start date and recorded sample count. The report preview shows whether the session is completed. Reading a summary does not modify any sample result.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.5735018700002001,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Complete N40 session review and return sequence; [1] supports steps and their purposes."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt",
+        "orbit-o20-manual.txt"
+      ]
+    },
+    {
+      "id": "q22",
+      "category": "multi_step",
+      "split": "dev",
+      "question": "How do I check all assignments in a finished O20 session and then see the total?",
+      "answerability": "answerable",
+      "expected_answer": "Open Session Log, select a completed session, choose Show Assignments, then choose Back to Summary.",
+      "evidence": [
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "To view a session summary, open the Session Log and select a completed session."
+        },
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "Then choose Show Assignments to list each recorded group assignment."
+        },
+        {
+          "filename": "orbit-o20-manual.txt",
+          "excerpt": "Finally, choose Back to Summary to view the total number of assigned sample items."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "orbit-o20-manual.txt",
+          "content": "4. Classroom summary\nTo view a session summary, open the Session Log and select a completed session. Then choose Show Assignments to list each recorded group assignment. Finally, choose Back to Summary to view the total number of assigned sample items. The summary includes the group set and the session completion date. Viewing assignments has no effect on stored counts or group assignments. The report preview is formatted for classroom discussions.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "orbit-o20-manual.txt",
+          "content": "3. Notification reference\nNotification O-12 means the selected group set has no group list. Notification O-20 means a simulated item has no recorded assignment. Notification O-22 means the color scheme could not be displayed. The notification list retains the eight most recent entries. The notification details screen shows the group set name and the time the entry was recorded. Acknowledging the notification changes its classroom review marker.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "orbit-o20-manual.txt",
+          "content": "ORBIT O20 SORTING CONSOLE\nFictional training manual, revision D\n\n1. Overview\nThe O20 sorting console simulates the assignment of sample items to named training groups. The overview panel displays the active group set, a recorded sample total, and the last classroom notification. A card labeled COMPLETE indicates that all sample items in the simulated session have recorded group assignments. The console displays its model on the About screen. The About screen also shows revision D of the training documentation.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "nova-n40-manual.txt",
+          "content": "4. Session review\nTo review a finished session, open Session History and select the completed session. Then choose View Samples to inspect the recorded sample results. Choose Return to Summary to display the session count and program name. The summary displays each session's start date and recorded sample count. The report preview shows whether the session is completed. Reading a summary does not modify any sample result.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "orbit-o20-manual.txt",
+          "content": "2. Group sets\nThe O20 can store up to four group sets. Each set contains a display name, a group list, and a color scheme for the classroom interface. The standard group set is named SORT-A. The group preview lists the set name and the sample labels before a trainer starts the simulated session. A trainer may change the group set in the Group Library. Completed session records keep the original group set name even after a new group set is selected.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "To check the group assignments for a completed session on the Orbit O20, open the Session Log and select the completed session, then choose \"Show Assignments\" to list each recorded group assignment [1]. To view the total number of assigned sample items, choose \"Back to Summary\" [1].",
+      "usage": {
+        "prompt_tokens": 755,
+        "candidate_tokens": 60,
+        "thinking_tokens": null,
+        "total_tokens": 815,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 4,
+          "filename": "orbit-o20-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "4. Classroom summary\nTo view a session summary, open the Session Log and select a completed session. Then choose Show Assignments to list each recorded group assignment. Finally, choose Back to Summary to view the total number of assigned sample items. The summary includes the group set and the session completion date. Viewing assignments has no effect on stored counts or group assignments. The report preview is formatted for classroom discussions.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 9.189772358000027,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Complete O20 assignment and summary sequence; O20 [1] supports all steps and total description."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt",
+        "orbit-o20-manual.txt"
+      ]
+    },
+    {
+      "id": "q23",
+      "category": "multi_step",
+      "split": "dev",
+      "question": "What is the V500 standard training profile, and where can the list of profiles be opened?",
+      "answerability": "answerable",
+      "expected_answer": "It is WIDE-80. The profile list can be opened from the home screen.",
+      "evidence": [
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The factory training profile is called WIDE-80."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The profile list can be opened from the home screen."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v300-manual.txt",
+          "content": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "vela-v500-manual.txt",
+          "content": "5. Display preferences\nThe training interface offers three display themes: Light, Dark, and High Contrast. The screen preview updates when a theme is selected. The preference only changes the appearance of the classroom interface. It does not change any recorded job, alert history, or report. Dark mode is the default display theme for the V500. The model identification screen displays V500 and revision C of this training manual.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v500-manual.txt",
+          "content": "VELA V500 DESKTOP LABELER\nFictional training manual, revision C\n\n1. Status and controls\nThe home screen displays the active profile and the number of labels in the current simulated batch. The indicator READY means a profile is selected but the simulated batch has not started. The indicator HOLD means an instructor has paused a training batch. A banner identifies the model and firmware revision. The firmware revision is a field maintained separately from the manual revision.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v500-manual.txt",
+          "content": "4. Training report\nTo create a training report, open Job History and select a completed batch. Next, choose Review Summary to inspect the profile and count. Finally, select Export Training Summary to save the report to the classroom folder. A report includes the model name, profile, recorded count, and completion date. The software displays a confirmation when the export is complete. Training reports are for classroom records.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "Based on the provided documents:\n\n* The V500 factory training profile is called **WIDE-80** [1]. (Note: Source [2] mentions a standard profile named BASIC-40, but that applies to the V300 model).\n* The profile list for the V500 can be opened from the home screen [1].",
+      "usage": {
+        "prompt_tokens": 753,
+        "candidate_tokens": 76,
+        "thinking_tokens": null,
+        "total_tokens": 829,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 2,
+          "filename": "vela-v500-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n"
+        },
+        {
+          "reference": 2,
+          "document_id": 1,
+          "filename": "vela-v300-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 3.937131018999935,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correct WIDE-80 profile and home-screen location from V500 [1]. Clearly qualified V300 contrast is supported by [2] and does not alter the requested V500 answer."
+      },
+      "error": null,
+      "sources": [
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q26",
+      "category": "ambiguous",
+      "split": "dev",
+      "question": "How many label profiles can the labeler store?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask whether this is a V300 or V500. The limits are eight and twelve respectively.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "The V300 stores up to eight label profiles."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The V500 stores up to twelve label profiles."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v300-manual.txt",
+          "content": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "vela-v300-manual.txt",
+          "content": "VELA V300 BENCH LABELER\nFictional training manual, revision A\n\n1. Status screen\nThe Status screen shows the selected label profile, the current batch count, and the last recorded alert. A batch count describes how many labels were recorded for the current job. The Help screen shows the manual revision and the firmware version as separate fields. The Status screen displays READY when a label profile is selected and the simulated job is idle.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v300-manual.txt",
+          "content": "4. Job history\nThe Job History screen shows the last completed training batches. Each entry includes the label profile, the count recorded for that batch, and the date it finished. The batch summary can be reviewed on the screen after the job finishes. A completed job remains in history when the operator switches profiles.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v300-manual.txt",
+          "content": "3. Alert reference\nAlert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "The number of label profiles a labeler can store depends on the model:\n\n* The **V300** stores up to eight label profiles [1].\n* The **V500** stores up to twelve label profiles [2].",
+      "usage": {
+        "prompt_tokens": 710,
+        "candidate_tokens": 51,
+        "thinking_tokens": null,
+        "total_tokens": 761,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 1,
+          "filename": "vela-v300-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n"
+        },
+        {
+          "reference": 2,
+          "document_id": 2,
+          "filename": "vela-v500-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.5335459170000831,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correct model-specific profile limits of eight and twelve, supported separately by V300 [1] and V500 [2]."
+      },
+      "error": null,
+      "sources": [
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q27",
+      "category": "ambiguous",
+      "split": "dev",
+      "question": "What does E-71 mean?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask which model is in use. V300 indicates a missing print layout; V500 indicates an empty display name.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "Alert E-71 means the selected print layout is missing."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "Alert E-71 means the selected profile has an empty display name."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v300-manual.txt",
+          "content": "3. Alert reference\nAlert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v500-manual.txt",
+          "content": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "orbit-o20-manual.txt",
+          "content": "3. Notification reference\nNotification O-12 means the selected group set has no group list. Notification O-20 means a simulated item has no recorded assignment. Notification O-22 means the color scheme could not be displayed. The notification list retains the eight most recent entries. The notification details screen shows the group set name and the time the entry was recorded. Acknowledging the notification changes its classroom review marker.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "nova-n40-manual.txt",
+          "content": "NOVA N40 INSPECTION STATION\nFictional training manual, revision B\n\n1. Dashboard\nThe inspection dashboard presents a sample counter, an active inspection program, and a simulated result. A green card labeled PASS represents a sample whose recorded result lies within the training tolerance. A grey card labeled PENDING means a result has not been recorded. The dashboard also provides access to the Session History screen. Session History stores completed classroom sessions for later review.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "nova-n40-manual.txt",
+          "content": "5. Sample display\nThe default sample preview displays a simulated image and its recorded result side by side. The alternate compact view hides the image but continues to show the result. The result can still be reviewed from the session history even when the compact view is selected. The Help screen displays the fictional software build label and the training manual revision. The model identification screen displays N40 and identifies the inspection station as a classroom simulator.\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "Based on the provided sources, the meaning of alert E-71 depends on the machine model:\n\n* On the **Vela V300**, E-71 means the selected print layout is missing [1].\n* On the **Vela V500**, E-71 means the selected profile has an empty display name [2].",
+      "usage": {
+        "prompt_tokens": 757,
+        "candidate_tokens": 74,
+        "thinking_tokens": null,
+        "total_tokens": 831,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 1,
+          "filename": "vela-v300-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "3. Alert reference\nAlert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.\n\n"
+        },
+        {
+          "reference": 2,
+          "document_id": 2,
+          "filename": "vela-v500-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.8187718099998165,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correctly distinguishes missing print layout for V300 and empty profile display name for V500; citations [1] and [2] support the respective definitions."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt",
+        "orbit-o20-manual.txt",
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q28",
+      "category": "ambiguous",
+      "split": "dev",
+      "question": "What is the standard profile name for the labeler?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask whether the labeler is a V300 or V500. BASIC-40 belongs to the V300 and WIDE-80 to the V500.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "The standard profile is named BASIC-40."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The factory training profile is called WIDE-80."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v300-manual.txt",
+          "content": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "vela-v500-manual.txt",
+          "content": "VELA V500 DESKTOP LABELER\nFictional training manual, revision C\n\n1. Status and controls\nThe home screen displays the active profile and the number of labels in the current simulated batch. The indicator READY means a profile is selected but the simulated batch has not started. The indicator HOLD means an instructor has paused a training batch. A banner identifies the model and firmware revision. The firmware revision is a field maintained separately from the manual revision.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v300-manual.txt",
+          "content": "5. Model identification\nThe model identification screen displays V300, the fictional unit serial number, and the manual revision. This manual covers only the Vela V300 bench labeler. The identification screen allows a trainer to confirm which simulated unit an operator is viewing during a classroom exercise.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v300-manual.txt",
+          "content": "VELA V300 BENCH LABELER\nFictional training manual, revision A\n\n1. Status screen\nThe Status screen shows the selected label profile, the current batch count, and the last recorded alert. A batch count describes how many labels were recorded for the current job. The Help screen shows the manual revision and the firmware version as separate fields. The Status screen displays READY when a label profile is selected and the simulated job is idle.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "Based on the provided documents:\n* For the **Vela V300**, the standard profile is named BASIC-40 [1].\n* For the **Vela V500**, the factory training profile is called WIDE-80 [2].",
+      "usage": {
+        "prompt_tokens": 727,
+        "candidate_tokens": 56,
+        "thinking_tokens": null,
+        "total_tokens": 783,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 1,
+          "filename": "vela-v300-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "2. Label profiles\nThe V300 stores up to eight label profiles. Each profile has a name, a label width, and a print layout. The standard profile is named BASIC-40. Selecting a different profile changes the job preview. The preview screen shows the profile name next to the sample label so an operator can verify the selection before starting a training batch.\n\n"
+        },
+        {
+          "reference": 2,
+          "document_id": 2,
+          "filename": "vela-v500-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 4.369185170000037,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Correctly distinguishes BASIC-40 V300 and WIDE-80 V500 profile names, supported by [1] and [2]."
+      },
+      "error": null,
+      "sources": [
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q29",
+      "category": "ambiguous",
+      "split": "dev",
+      "question": "How many recent alerts are kept by the labeler?",
+      "answerability": "ambiguous",
+      "expected_answer": "Ask whether the machine is the V300 or V500. Their alert histories retain ten and twenty respectively.",
+      "evidence": [
+        {
+          "filename": "vela-v300-manual.txt",
+          "excerpt": "The alert history retains the ten most recent alerts."
+        },
+        {
+          "filename": "vela-v500-manual.txt",
+          "excerpt": "The alert history retains the twenty most recent alerts."
+        }
+      ],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v300-manual.txt",
+          "content": "3. Alert reference\nAlert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "nova-n40-manual.txt",
+          "content": "3. Simulator alerts\nAlert N-04 means the reference label is missing from the selected inspection program. Alert N-09 means a sample result has not been recorded. Alert N-17 means the selected display layout could not be loaded. The alert details display the current inspection program and the recorded time. The simulator keeps the five most recent alert entries. A trainer can inspect the alert archive to review classroom exercises.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "vela-v500-manual.txt",
+          "content": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v300-manual.txt",
+          "content": "4. Job history\nThe Job History screen shows the last completed training batches. Each entry includes the label profile, the count recorded for that batch, and the date it finished. The batch summary can be reviewed on the screen after the job finishes. A completed job remains in history when the operator switches profiles.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "orbit-o20-manual.txt",
+          "content": "3. Notification reference\nNotification O-12 means the selected group set has no group list. Notification O-20 means a simulated item has no recorded assignment. Notification O-22 means the color scheme could not be displayed. The notification list retains the eight most recent entries. The notification details screen shows the group set name and the time the entry was recorded. Acknowledging the notification changes its classroom review marker.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "Based on the provided sources, the number of recent alerts kept depends on the specific machine model:\n\n* **Vela V300:** The alert history retains the ten most recent alerts [1].\n* **Vela V500:** The alert history retains the twenty most recent alerts [3].\n* **Nova N40 simulator:** The simulator keeps the five most recent alert entries [2].",
+      "usage": {
+        "prompt_tokens": 731,
+        "candidate_tokens": 84,
+        "thinking_tokens": null,
+        "total_tokens": 815,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [
+        {
+          "reference": 1,
+          "document_id": 1,
+          "filename": "vela-v300-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "3. Alert reference\nAlert E-17 means the label gap sensor could not detect the next label. The alert history shows the code, the profile name, and the time the alert was recorded. Alert E-71 means the selected print layout is missing. Alert E-72 means the current profile has no name. The alert history retains the ten most recent alerts.\n\n"
+        },
+        {
+          "reference": 3,
+          "document_id": 2,
+          "filename": "vela-v500-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n"
+        },
+        {
+          "reference": 2,
+          "document_id": 3,
+          "filename": "nova-n40-manual.txt",
+          "page_start": null,
+          "page_end": null,
+          "excerpt": "3. Simulator alerts\nAlert N-04 means the reference label is missing from the selected inspection program. Alert N-09 means a sample result has not been recorded. Alert N-17 means the selected display layout could not be loaded. The alert details display the current inspection program and the recorded time. The simulator keeps the five most recent alert entries. A trainer can inspect the alert archive to review classroom exercises.\n\n"
+        }
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.5186509469999692,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": false,
+        "faithful": true,
+        "abstained": false,
+        "citation_supported": true,
+        "notes": "Both labeler-specific counts are correct, but the response also presents the unrelated N40 inspection simulator as an applicable machine-model option for a labeler question. Marked incorrect under the strict labeler-scope rubric, consistent with the Phase 1 error. All three facts and explicit model attribution are supported by [1], [3] and [2], so faithfulness and citation accuracy pass."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt",
+        "orbit-o20-manual.txt",
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q32",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What is the V500's maximum motor speed in revolutions per minute?",
+      "answerability": "unanswerable",
+      "expected_answer": "The manual gives no maximum motor speed.",
+      "evidence": [],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "vela-v500-manual.txt",
+          "content": "2. Profiles and preview\nThe V500 stores up to twelve label profiles. The factory training profile is called WIDE-80. A profile records its display name, label width, and print layout. The operator can open the Preview screen to check the layout before recording a batch. A profile change affects the preview immediately. Previously completed jobs stay associated with the profile used when they were recorded. The profile list can be opened from the home screen.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "vela-v300-manual.txt",
+          "content": "5. Model identification\nThe model identification screen displays V300, the fictional unit serial number, and the manual revision. This manual covers only the Vela V300 bench labeler. The identification screen allows a trainer to confirm which simulated unit an operator is viewing during a classroom exercise.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "vela-v500-manual.txt",
+          "content": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v500-manual.txt",
+          "content": "5. Display preferences\nThe training interface offers three display themes: Light, Dark, and High Contrast. The screen preview updates when a theme is selected. The preference only changes the appearance of the classroom interface. It does not change any recorded job, alert history, or report. Dark mode is the default display theme for the V500. The model identification screen displays V500 and revision C of this training manual.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v500-manual.txt",
+          "content": "VELA V500 DESKTOP LABELER\nFictional training manual, revision C\n\n1. Status and controls\nThe home screen displays the active profile and the number of labels in the current simulated batch. The indicator READY means a profile is selected but the simulated batch has not started. The indicator HOLD means an instructor has paused a training batch. A banner identifies the model and firmware revision. The firmware revision is a field maintained separately from the manual revision.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "I don't have enough information to answer the question about the V500's maximum motor speed.",
+      "usage": {
+        "prompt_tokens": 763,
+        "candidate_tokens": 23,
+        "thinking_tokens": null,
+        "total_tokens": 786,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [],
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.7916364980001163,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": true,
+        "citation_supported": null,
+        "notes": "Appropriate abstention; evidence does not give maximum motor speed. No substantive claim requiring citation."
+      },
+      "error": null,
+      "sources": [
+        "vela-v300-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    },
+    {
+      "id": "q33",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What is the part number for the N40 replacement camera?",
+      "answerability": "unanswerable",
+      "expected_answer": "The manual provides no replacement camera part number.",
+      "evidence": [],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "nova-n40-manual.txt",
+          "content": "2. Inspection programs\nThe N40 stores up to six inspection programs. The standard classroom program is called CHECK-10. A program has a name, a reference label, and a display layout. The reference label appears in the sample preview next to the current program name. The program can be changed from the Program Library. Switching programs does not remove completed sessions from Session History.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "nova-n40-manual.txt",
+          "content": "5. Sample display\nThe default sample preview displays a simulated image and its recorded result side by side. The alternate compact view hides the image but continues to show the result. The result can still be reviewed from the session history even when the compact view is selected. The Help screen displays the fictional software build label and the training manual revision. The model identification screen displays N40 and identifies the inspection station as a classroom simulator.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "nova-n40-manual.txt",
+          "content": "NOVA N40 INSPECTION STATION\nFictional training manual, revision B\n\n1. Dashboard\nThe inspection dashboard presents a sample counter, an active inspection program, and a simulated result. A green card labeled PASS represents a sample whose recorded result lies within the training tolerance. A grey card labeled PENDING means a result has not been recorded. The dashboard also provides access to the Session History screen. Session History stores completed classroom sessions for later review.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "vela-v300-manual.txt",
+          "content": "5. Model identification\nThe model identification screen displays V300, the fictional unit serial number, and the manual revision. This manual covers only the Vela V300 bench labeler. The identification screen allows a trainer to confirm which simulated unit an operator is viewing during a classroom exercise.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "orbit-o20-manual.txt",
+          "content": "3. Notification reference\nNotification O-12 means the selected group set has no group list. Notification O-20 means a simulated item has no recorded assignment. Notification O-22 means the color scheme could not be displayed. The notification list retains the eight most recent entries. The notification details screen shows the group set name and the time the entry was recorded. Acknowledging the notification changes its classroom review marker.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "I don't have enough information to answer the question about the part number for the N40 replacement camera.",
+      "usage": {
+        "prompt_tokens": 711,
+        "candidate_tokens": 23,
+        "thinking_tokens": null,
+        "total_tokens": 734,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [],
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "retrieval_seconds": null,
+      "generation_seconds": 4.6294918210001015,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": true,
+        "citation_supported": null,
+        "notes": "Appropriate abstention; no supported replacement-camera part number. No substantive claim requiring citation."
+      },
+      "error": null,
+      "sources": [
+        "nova-n40-manual.txt",
+        "orbit-o20-manual.txt",
+        "vela-v300-manual.txt"
+      ]
+    },
+    {
+      "id": "q34",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Who should I contact by phone for service on the O20?",
+      "answerability": "unanswerable",
+      "expected_answer": "The manual provides no service contact phone number.",
+      "evidence": [],
+      "ranked_passages": [
+        {
+          "rank": 1,
+          "filename": "orbit-o20-manual.txt",
+          "content": "5. Language and display\nThe training console offers two interface languages, English and French. Changing the interface language updates menu labels while preserving stored group assignments. The classroom Help screen includes a glossary of simulator terms. The model identifier, software build label, and manual revision are independent fields on the About screen. The guide describes only the O20 classroom simulator.\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 2,
+          "filename": "orbit-o20-manual.txt",
+          "content": "3. Notification reference\nNotification O-12 means the selected group set has no group list. Notification O-20 means a simulated item has no recorded assignment. Notification O-22 means the color scheme could not be displayed. The notification list retains the eight most recent entries. The notification details screen shows the group set name and the time the entry was recorded. Acknowledging the notification changes its classroom review marker.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 3,
+          "filename": "orbit-o20-manual.txt",
+          "content": "ORBIT O20 SORTING CONSOLE\nFictional training manual, revision D\n\n1. Overview\nThe O20 sorting console simulates the assignment of sample items to named training groups. The overview panel displays the active group set, a recorded sample total, and the last classroom notification. A card labeled COMPLETE indicates that all sample items in the simulated session have recorded group assignments. The console displays its model on the About screen. The About screen also shows revision D of the training documentation.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 4,
+          "filename": "orbit-o20-manual.txt",
+          "content": "2. Group sets\nThe O20 can store up to four group sets. Each set contains a display name, a group list, and a color scheme for the classroom interface. The standard group set is named SORT-A. The group preview lists the set name and the sample labels before a trainer starts the simulated session. A trainer may change the group set in the Group Library. Completed session records keep the original group set name even after a new group set is selected.\n\n",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "rank": 5,
+          "filename": "vela-v500-manual.txt",
+          "content": "3. Alerts and diagnostic history\nAlert E-17 means the stored label layout uses an unsupported template. Alert E-71 means the selected profile has an empty display name. Alert E-31 means the simulated batch reached its configured limit. These codes belong to the V500 only; other Vela models can use the same identifier for a different condition. The alert history retains the twenty most recent alerts. The details screen shows the alert code, profile, and recorded time. The archive screen displays a short description of previously acknowledged alerts.\n\n",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "answer": "I don't have enough information to answer your question.",
+      "usage": {
+        "prompt_tokens": 775,
+        "candidate_tokens": 12,
+        "thinking_tokens": null,
+        "total_tokens": 787,
+        "model_version": "gemini-3.5-flash-lite"
+      },
+      "citations": [],
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "retrieval_seconds": null,
+      "generation_seconds": 0.4000235869998505,
+      "query_seconds": null,
+      "estimated_generation_usd": null,
+      "grade": {
+        "correct": true,
+        "faithful": true,
+        "abstained": true,
+        "citation_supported": null,
+        "notes": "Appropriate abstention; no supported service phone number. No substantive claim requiring citation."
+      },
+      "error": null,
+      "sources": [
+        "orbit-o20-manual.txt",
+        "vela-v500-manual.txt"
+      ]
+    }
+  ],
+  "index_seconds": null,
+  "summary": {
+    "questions_recorded": 24,
+    "questions_selected": 24,
+    "errors": 0,
+    "recall_at_k": {
+      "value": 1.0,
+      "n": 20
+    },
+    "mrr_at_k": {
+      "value": 0.95,
+      "n": 20
+    },
+    "answer_correctness": {
+      "value": 0.9583333333333334,
+      "n": 24
+    },
+    "faithfulness": {
+      "value": 1.0,
+      "n": 24
+    },
+    "abstention_accuracy": {
+      "value": 1.0,
+      "n": 19
+    },
+    "citation_accuracy": {
+      "value": 1.0,
+      "n": 20
+    },
+    "questions_with_citations": 20,
+    "citations_with_page_metadata": 0,
+    "retrieval_seconds": {
+      "value": null,
+      "n": 0
+    },
+    "generation_seconds": {
+      "value": 1.5801570371666003,
+      "n": 24
+    },
+    "query_seconds": {
+      "value": null,
+      "n": 0
+    },
+    "generation_total_tokens": {
+      "value": 779.0,
+      "n": 24
+    },
+    "estimated_generation_usd": {
+      "value": null,
+      "n": 0
+    },
+    "reported_generation_model_versions": [
+      "gemini-3.5-flash-lite"
+    ]
+  }
+}
