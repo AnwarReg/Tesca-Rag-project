@@ -45,7 +45,7 @@ def embed(texts: list[str]) -> list[list[float]]:
     return vectors
 
 
-def generate_with_usage(prompt: str) -> tuple[str, dict[str, int | None]]:
+def generate_with_usage(prompt: str) -> tuple[str, dict[str, int | str | None]]:
     """Generate an answer and capture provider-reported token counts if available."""
     response = client.models.generate_content(model=GENERATION_MODEL, contents=prompt)
     answer = response.text
@@ -58,6 +58,7 @@ def generate_with_usage(prompt: str) -> tuple[str, dict[str, int | None]]:
         "candidate_tokens": metadata.candidates_token_count if metadata else None,
         "thinking_tokens": metadata.thoughts_token_count if metadata else None,
         "total_tokens": metadata.total_token_count if metadata else None,
+        "model_version": getattr(response, "model_version", None),
     }
 
 
