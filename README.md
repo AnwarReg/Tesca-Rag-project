@@ -17,7 +17,7 @@ flowchart LR
     L --> A
 ```
 
-The current pipeline extracts PDF text, creates overlapping chunks, embeds them with Gemini, and stores the text and vectors in PostgreSQL. Questions retrieve five chunks scoped to the authenticated user's documents. The backend prompts Gemini with those passages and returns an answer and source filenames.
+The current pipeline extracts PDF text and preserves physical page information. It creates section-aware chunks, embeds them with Gemini, and stores the text and vectors in PostgreSQL. Questions retrieve five chunks scoped to the authenticated user's documents. Gemini receives source-labeled passages, and the API resolves citation references to the retrieved evidence. The dashboard displays filenames, page ranges, and expandable excerpts.
 
 AWS infrastructure is defined using Terraform, with an EC2-backed ECS service, ECR, RDS, S3, and CloudWatch. Local development uses Docker Compose. The repository also defines a GitHub Actions backend deployment workflow.
 
@@ -34,6 +34,17 @@ The first evaluation uses four fictional training manuals and 36 labeled questio
 These measurements describe the synthetic corpus and one recorded model run. The key observed failure was mixing technical definitions across machine models even when the correct passage was retrieved.
 
 See the [Phase 1 report](backend/evaluation/results/PHASE_1.md), [dataset methodology](backend/evaluation/DATASET.md), and [saved evaluation outputs](backend/evaluation/results/phase1-baseline.json).
+
+### Phase 2 — Chunking and citations
+
+Independent experiments changed chunking and source attribution separately on the same 24 development questions.
+
+- Section-aware ranking improved MRR@5 from **0.85 to 0.95** with unchanged 100% top-five recall.
+- With identical character chunks, source attribution improved correctness from **91.7% to 100%** in the repeated control comparison.
+- The selected section-aware and attributed configuration reached **95.8% correctness** and **100% faithfulness** on 24 questions, with **100% citation support** on 20 applicable factual answers. It used **35.7% fewer generation tokens** than attributed character chunks.
+- A live two-page synthetic PDF test also returned and verified a citation to physical page 2. The benchmark fixtures have unknown page numbers and support document-level citation grading.
+
+Read the [Phase 2 experimental report](backend/evaluation/results/PHASE_2.md) for the individual comparisons, failures, trade-offs, and saved results. Holdout questions are reserved for the final evaluation.
 
 ## Run locally
 
